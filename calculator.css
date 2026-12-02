@@ -5,6 +5,8 @@
 }
 body,html{
     background: linear-gradient(to top right, rgb(0, 179, 255), rgb(191, 222, 240));
+    height: 100%;
+    width: 100%;
 }
 .header{
     display: flex;
